@@ -20,6 +20,10 @@ A shared Realmroot account for agents to sign in to apps under test is in `~/.co
 - `~/Develop/oss/`: open-source repositories. Clone open-source projects here for research or fork-related work.
 - `~/Develop/bogit/bbox/`: Reusable commands can be maintained in here and installed locally through uv. See the repository README for development and installation.
 
+## Handbook
+
+The owner's standing decisions for the repositories under `~/Develop/bogit/` are in the `bstack-handbook` skill, which loads only when asked for. Before planning or changing one of them, run `skills show bstack-handbook` and follow its lookup order, unless an entry skill such as `autopilot`, `bugfix`, or `xplan` has already loaded it. Outside `autopilot`, the questions its authority handbook reserves for the owner are still asked.
+
 ## Worktrees
 
 Use the `manage-worktrees` skill when manually creating worktrees.

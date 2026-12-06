@@ -3,3 +3,10 @@
 .idea
 .vscode
 .claude/settings.local.json
+
+# Pi runtime artifacts
+**/.pi/tasks/
+**/.pi/delegate/
+**/.pi/fusion/
+**/.pi/goals/
+**/.pi/.goals-pool-snapshot.json

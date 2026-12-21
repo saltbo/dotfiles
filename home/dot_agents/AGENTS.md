@@ -12,7 +12,7 @@ Write the final report to the user in Simplified Chinese, which the owner reads 
 
 ## Test account
 
-A shared Realmroot account for agents to sign in to apps under test is in `~/.config/realmroot/agent-tester.env`. Use it for sign-in checks instead of creating an account. For browser checks, use `ego-browser` and create the task space with the profile named `Agent Tester` (look its id up with `profiles()`); that account is already signed in to Realmroot there, so clicking an app's sign-in is enough. Never print or commit its password. Create a separate account only when a test needs a specific identity, such as a paid plan or an admin role.
+A shared account for agents to sign in to apps under test, locally and in production, is in `~/.config/realmroot/agent-tester.env`. Its email and password sign in through Realmroot, and directly to an app that keeps its own accounts; an app's `AGENTS.md` says what role it holds there. Use it for sign-in checks and live checks instead of creating an account, and do not report a check as impossible for want of one. For browser checks, use `ego-browser` and create the task space with the profile named `Agent Tester` (look its id up with `profiles()`); that account is already signed in to Realmroot there, so clicking an app's sign-in is enough. Never print or commit its password. Create a separate account only when a test needs an identity the shared one does not have, such as a paid plan.
 
 ## Directories
 

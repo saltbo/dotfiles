@@ -38,7 +38,7 @@ Prefer Homebrew for command-line tools. Use uv for the Python ecosystem and Volt
 
 ## Long commands and waits
 
-Run a build, a test suite, a CI or deploy wait, or anything else likely to take minutes through `tend`, then go on with other work or end your turn instead of polling. `tend run --match '<regex>' -- <command>` runs a command, and `tend until --every 30s '<check>'` repeats a check until it succeeds. Each returns at the first thing worth a look, such as a matching line, a sign of trouble, or a job that is stuck or slow, while the job runs on. `tend next <id>` returns at the next one, and `tend log <id>` reads the full output.
+Run a server, a build, a test suite, a CI or deploy wait, or anything else likely to take minutes through `tend`, then go on with other work or end your turn instead of polling. `tend run --match '<regex>' -- <command>` runs a command, and `tend until --every 30s '<check>'` repeats a check until it succeeds. Each returns at the first thing worth a look, such as a matching line, a sign of trouble, or a job that is stuck or slow, while the job runs on. `tend next <id>` returns at the next one, also after your harness stopped the command at a time limit, which ends a plain background server. `tend stop <id>` ends the job, and `tend log <id>` reads the full output.
 
 What wakes you when `tend` returns depends on the agent: Claude Code runs it with `--follow` in `Monitor`, Pi calls its `monitor` tool in place of `tend run` and `tend until`, and the others run it as a background command.
 

@@ -36,9 +36,11 @@ Prefer Homebrew for command-line tools. Use uv for the Python ecosystem and Volt
 
 `sed` is an alias for GNU sed (`gsed`), not the macOS one.
 
-## Command output
+## Long commands and waits
 
-RTK compresses output for integrated commands; run commands normally. If output is truncated, follow its recovery instructions to read the full result. If output is unusable, rerun with `rtk bypass <command>`.
+Run a build, a test suite, a CI or deploy wait, or anything else likely to take minutes through `tend`, then go on with other work or end your turn instead of polling. `tend run --match '<regex>' -- <command>` runs a command, and `tend until --every 30s '<check>'` repeats a check until it succeeds. Each returns at the first thing worth a look, such as a matching line, a sign of trouble, or a job that is stuck or slow, while the job runs on. `tend next <id>` returns at the next one, and `tend log <id>` reads the full output.
+
+What wakes you when `tend` returns depends on the agent: Claude Code runs it with `--follow` in `Monitor`, Pi calls its `monitor` tool in place of `tend run` and `tend until`, and the others run it as a background command.
 
 ## Eat your shit
 

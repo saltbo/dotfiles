@@ -1,0 +1,15 @@
+{
+  "command-reminder": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "command": "~/.gemini/config/hooks/command-reminder.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

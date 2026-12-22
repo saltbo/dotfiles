@@ -37,6 +37,8 @@ The `manage-dotfiles` and `manage-worktrees` skills live under `~/.agents/skills
 
 The Claude Code Bash hook `~/.claude/hooks/bash-pretool.sh` caps the foreground timeout (120s, `CLAUDE_BASH_TIMEOUT_CAP_MS` overrides it), so a long command moves to the background. `~/.claude/hooks/bash-watch.sh` then watches it with bbox's `tend` and wakes the agent when it is stuck, slow, or in trouble. `~/.claude/settings.json` stays unmanaged, so register the first there as a `PreToolUse` hook for `Bash`, and the second as a `PostToolUse` hook for `Bash` with `async` and `asyncRewake` set and a `timeout` of 14400.
 
+Antigravity tells its model that a background command is still running only on request. `~/.gemini/config/hooks/command-reminder.sh` makes that request, after 5 minutes, for every command without one.
+
 To inspect or apply the managed agent configuration:
 
 ```sh

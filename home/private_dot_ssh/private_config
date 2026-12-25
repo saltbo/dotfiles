@@ -1,5 +1,3 @@
-Include ~/.colima/ssh_config
-
 Include ~/.orbstack/ssh/config
 
 Host github.com
